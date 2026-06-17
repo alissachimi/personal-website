@@ -2,7 +2,7 @@ import re
 import time
 import threading
 import requests
-from flask import Flask, render_template, jsonify
+from flask import Flask, render_template, jsonify, send_from_directory
 
 app = Flask(__name__)
 
@@ -73,6 +73,17 @@ def extension_stats():
         "cached_at": int(_cache["fetched_at"]),
     })
 
+@app.route("/garden_game")
+def game():
+    return send_from_directory("static/garden_game/www", "index.html")
+
+@app.route("/gangster_goose")
+def gangster_goose():
+    return send_from_directory("static/gangster_goose", "index.html")
+
+@app.route("/gangster_goose/<path:filename>")
+def gangster_goose_static(filename):
+    return send_from_directory("static/gangster_goose", filename)
 
 if __name__ == "__main__":
     app.run(debug=True)
