@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alissa Chimienti</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- AOS (scroll animations) -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+  <!-- Aurora background blobs -->
+  <div class="aurora" aria-hidden="true">
+    <div class="aurora__blob aurora__blob--1"></div>
+    <div class="aurora__blob aurora__blob--2"></div>
+    <div class="aurora__blob aurora__blob--3"></div>
+  </div>
+
+  <!-- ─── NAV ─────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <a class="navbar__logo" href="#" onclick="showSection('hero')">ajc.</a>
+    <ul class="navbar__links" id="navLinks">
+      <li><a href="#" class="nav-link active" data-section="hero">Home</a></li>
+      <li><a href="#" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#" class="nav-link" data-section="school">School</a></li>
+      <li><a href="#" class="nav-link" data-section="social">Social</a></li>
+    </ul>
+    <button class="navbar__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─────────────────────────────────────────── -->
+  <section class="section section--active" id="hero">
+    <div class="hero">
+      <p class="hero__eyebrow">hello, world ✦</p>
+      <h1 class="hero__name">Alissa<br /><em>Chimienti</em></h1>
+      <p class="hero__tagline">designer · developer · creator</p>
+      <div class="hero__cta">
+        <button class="btn btn--primary" onclick="showSection('projects')">View My Work</button>
+        <button class="btn btn--ghost" onclick="showSection('contact')">Get In Touch</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────────── -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-avatar glass-card">
+          <img src="/static/images/alissa_profile.png" class="glass-card">
+        </div>
+        <div class="about-text">
+          <p class="about-intro">
+            I'm Alissa — a passionate creator who lives at the intersection of
+            <span class="highlight">technology</span> and
+            <span class="highlight">design</span>.
+          </p>
+          <p>
+            Whether I'm building sleek web apps, diving into coursework, or curating my corner of
+            the internet, I bring curiosity and care to everything I do.
+          </p>
+          <div class="skills-row">
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">JavaScript</span>
+            <span class="skill-chip">UI/UX</span>
+            <span class="skill-chip">Flask</span>
+            <span class="skill-chip">React</span>
+            <span class="skill-chip">Figma</span>
+          </div>
+          <button class="btn btn--primary" onclick="showSection('contact')">Let's Connect ✦</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─────────────────────────────────────── -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">Personal Projects</h2>
+      <p class="section-sub">my favorite creations</p>
+      <div class="cards-grid">
+
+        <!-- Tabby Cats Website Card -->
+        <div class="project-card glass-card project-card--tabby" data-aos="fade-up">
+          <div class="project-card__header">
+            <div class="project-card__icon project-card__icon--cat"><span>🐱</span></div>
+            <span class="project-card__type">Website</span>
+          </div>
+          <h3>MyTabbyCats.com</h3>
+          <p>A virtual pet web app where cat lovers can create, name, customize, and care for their own tabby cat — then bring it along on every browser tab with the companion Chrome extension.</p>
+          <div class="project-card__tags">
+            <span>Web App</span><span>Virtual Pet</span><span>Full-Stack</span>
+          </div>
+          <a href="https://www.mytabbycats.com" target="_blank" class="card-link">Visit site <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <!-- Tabby Cats Extension Card -->
+        <div class="project-card glass-card project-card--tabby project-card--extension" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card__header">
+            <div class="project-card__icon project-card__icon--cat"><span>🧩</span></div>
+            <span class="project-card__type">Chrome Extension</span>
+          </div>
+          <h3>Tabby Cats Extension</h3>
+          <p>A Chrome extension that lets your virtual cat from MyTabbyCats.com follow you across every webpage. Feed it, accessorize it, hover for love, and click to hide — your purr-sonal browsing companion.</p>
+          <div class="project-card__tags">
+            <span>Chrome Extension</span><span>JavaScript</span><span>MV3</span>
+          </div>
+
+          <!-- Live stats row -->
+          <div class="ext-stats">
+            <div class="ext-stat">
+              <i class="bi bi-people-fill"></i>
+              <span id="ext-users" class="ext-stat__value">—</span>
+              <span class="ext-stat__label">users</span>
+            </div>
+            <div class="ext-stat-divider"></div>
+            <div class="ext-stat">
+              <i class="bi bi-star-fill"></i>
+              <span id="ext-rating" class="ext-stat__value">—</span>
+              <span class="ext-stat__label">rating</span>
+            </div>
+            <div class="ext-stat-pulse" id="ext-pulse" title="Live data"></div>
+          </div>
+
+          <a href="https://chromewebstore.google.com/detail/tabby-cats-extension/jbcjahgocncdmgacdjhkkpajlemmpigb" target="_blank" class="card-link">View on Chrome Web Store <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card__header">
+            <div class="project-card__icon"><i class="bi bi-lightning-charge-fill"></i></div>
+            <span class="project-card__type">Project</span>
+          </div>
+          <h3>Project Name</h3>
+          <p>Describe your next project. What was the coolest technical challenge you overcame?</p>
+          <div class="project-card__tags">
+            <span>JavaScript</span><span>API</span>
+          </div>
+          <a href="#" class="card-link">View project <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="project-card glass-card project-card--add" data-aos="fade-up" data-aos-delay="300">
+          <i class="bi bi-plus-circle"></i>
+          <p>More coming soon</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SCHOOL ─────────────────────────────────────────── -->
+  <section class="section" id="school">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <p class="section-sub">my academic journey and the things I've learned along the way</p>
+
+      <div class="school-layout">
+        <div class="timeline">
+
+          <!-- Mizzou — CS -->
+          <div class="timeline-item" data-aos="fade-right">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-year">Aug 2022 – May 2026</span>
+              <h3>University of Missouri–Columbia</h3>
+              <p class="timeline-degree">B.S. Computer Science &nbsp;·&nbsp; B.S. Mathematics</p>
+              <p class="timeline-meta"><i class="bi bi-patch-check-fill"></i> GPA 4.0 &nbsp;·&nbsp; Minor: Information Technology</p>
+              <p class="timeline-certs"><i class="bi bi-award-fill"></i> Certificates: Web &amp; Mobile Applications Development · Media Technology &amp; Design · Honors</p>
+              <div class="activity-tags">
+                <span class="activity-tag activity-tag--leadership"><i class="bi bi-star-fill"></i> Alpha Omega Epsilon VP</span>
+                <span class="activity-tag activity-tag--leadership"><i class="bi bi-star-fill"></i> Competitive Programming SIG Co-Creator</span>
+                <span class="activity-tag">Engineering Student Council</span>
+                <span class="activity-tag">Develop[Her]</span>
+                <span class="activity-tag">Upsilon Pi Epsilon</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- St Charles East -->
+          <div class="timeline-item" data-aos="fade-right" data-aos-delay="120">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-year">Aug 2018 – May 2022</span>
+              <h3>St. Charles East High School</h3>
+              <p class="timeline-degree">High School Diploma</p>
+              <p class="timeline-meta"><i class="bi bi-patch-check-fill"></i> GPA 5.0</p>
+              <div class="activity-tags">
+                <span class="activity-tag activity-tag--leadership"><i class="bi bi-star-fill"></i> Math Honors Society President</span>
+                <span class="activity-tag activity-tag--leadership"><i class="bi bi-star-fill"></i> Superintendent Leadership Council</span>
+                <span class="activity-tag">Math Team</span>
+                <span class="activity-tag">Varsity Badminton</span>
+                <span class="activity-tag">Science National Honors Society</span>
+                <span class="activity-tag">FCCLA</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Sidebar -->
+        <div class="school-extras">
+          <div class="glass-card extras-card" data-aos="fade-left" data-aos-delay="100">
+            <h4><i class="bi bi-mortarboard-fill"></i> Awards </h4>
+            <ul>
+              <li>Outstanding Junior in Mizzou Electrical Engineering and Computer Science Department</li>
+              <li>Mizzou Honors College Oustanding Undergraduate Research Award</li>
+              <li>National Merit Scholar</li>
+              <li>36 ACT</li>
+              <li>AP Scholar with Distinction</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── SOCIAL ─────────────────────────────────────────── -->
+  <section class="section" id="social">
+    <div class="container">
+      <h2 class="section-title">Find Me Online</h2>
+      <p class="section-sub">links to my socials!</p>
+
+      <div class="social-grid">
+
+        <a href="https://github.com/alissachimi" target="_blank" class="social-card glass-card" data-aos="fade-up">
+          <div class="social-card__icon social-card__icon--github"><i class="bi bi-github"></i></div>
+          <h3>GitHub</h3>
+          <p>see all my repos & code experiments</p>
+          <span class="card-link">@alissachimi <i class="bi bi-arrow-up-right"></i></span>
+        </a>
+
+        <a href="https://linkedin.com/in/alissachimienti" target="_blank" class="social-card glass-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="social-card__icon social-card__icon--linkedin"><i class="bi bi-linkedin"></i></div>
+          <h3>LinkedIn</h3>
+          <p>my professional profile, experience, and career highlights</p>
+          <span class="card-link">Alissa Chimienti <i class="bi bi-arrow-up-right"></i></span>
+        </a>
+
+        <a href="https://instagram.com/alissajc3" target="_blank" class="social-card glass-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="social-card__icon social-card__icon--instagram"><i class="bi bi-instagram"></i></div>
+          <h3>Instagram</h3>
+          <p>a peek into my everyday life</p>
+          <span class="card-link">@alissajc3 <i class="bi bi-arrow-up-right"></i></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─────────────────────────────────────────── -->
+  <footer class="footer">
+    <p>crafted with <span class="heart">♥</span> by Alissa Chimienti · <span id="year"></span></p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
