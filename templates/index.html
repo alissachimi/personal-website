@@ -28,7 +28,7 @@
         <img src="/static/images/alissa_profile.png" alt="Alissa Chimienti" class="profile__avatar" />
       </div>
       <h1 class="profile__name">Alissa<br /><em>Chimienti</em></h1>
-      <p class="profile__tagline">designer · developer · creator</p>
+      <p class="profile__tagline">developer · designer · creator</p>
     </header>
 
     <!-- ─── TAB BAR ───────────────────────────────────── -->
@@ -88,8 +88,8 @@
 
           <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
             <div class="project-card__header">
-              <div class="project-card__icon"><span style="font-size:1.3rem">🪿</span></div>
-              <span class="project-card__type">Game</span>
+              <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🪿</span></div>
+              <span class="project-card__type">Web Game</span>
             </div>
             <h3>Gangster Goose</h3>
             <p>Play as a goose navigating a moral dilemma — go good or go evil to unlock Gangster Status. Built for the 2026 48 hr Adroit Game Jam.</p>
@@ -106,50 +106,87 @@
             </div>
           </div>
 
-          <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="160">
-            <div class="project-card__header">
-              <div class="project-card__icon"><span style="font-size:1.3rem">🍳</span></div>
-              <span class="project-card__type">iOS App</span>
-            </div>
-            <h3>sizzlr</h3>
-            <p>A dating-style app for finding your next favorite meal — swipe right on recipes you love, left on ones you don't, and let sizzlr build your personalized cookbook over time.</p>
-            <div class="project-card__tags">
-              <span>iOS</span><span>Swift</span><span>UX Design</span>
-            </div>
-            <div style="display:flex; flex-direction:column; gap:0.4rem; margin-top:auto;">
-              <a href="https://www.figma.com/design/Si3trazCJm9ZRiNJc4lisE/UX-Final-Project?node-id=0-1&p=f&t=nODOWrreNnuZgX4q-0" target="_blank" class="card-link">
-                <i class="bi bi-vector-pen"></i> View Figma prototype <i class="bi bi-arrow-up-right"></i>
-              </a>
-              <a href="YOUR_GITHUB_LINK_HERE" target="_blank" class="card-link">
-                <i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-up-right"></i>
-              </a>
-            </div>
-          </div>
+      <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="280">
+      <div class="project-card__header">
+        <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🐻</span></div>
+        <span class="project-card__type">Desktop Game</span>
+      </div>
+      <h3>Hangry Bears</h3>
+      <p>A 2-player pygame fighting game where two hungry bears battle it out on a conveyor belt. Play locally on one keyboard or go head-to-head over LAN. Created in 48 hrs on a team for the 2025 Adroit Game Jam.</p>
+      <div class="project-card__tags">
+        <span>Python</span><span>Pygame</span><span>LAN Multiplayer</span>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.4rem; margin-top:auto;">
+        <a href="#" onclick="document.getElementById('hangryBearsModal').style.display='flex'; return false;" class="card-link">
+          <i class="bi bi-joystick"></i> How to Play & Download <i class="bi bi-arrow-up-right"></i>
+        </a>
+        <a href="https://github.com/alissachimi/hangry-bears/tree/multiplayer_fixed" target="_blank" class="card-link">
+          <i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </div>
+    </div>
 
-          <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="240">
-            <div class="project-card__header">
-              <div class="project-card__icon"><span style="font-size:1.3rem">🎮</span></div>
-              <span class="project-card__type">Game</span>
-            </div>
-            <h3>Bloomville Garden Adventures</h3>
-            <p>Co-created a garden-themed game built with Kaboom.js for the 2024 48 hr Adroit game jam.</p>
-            <div class="project-card__tags">
-              <span>Kaboom.js</span><span>JavaScript</span>
-            </div>
-            <div style="display:flex; flex-direction:column; gap:0.4rem; margin-top:auto;">
-              <a href="/garden_game" class="card-link">
-                <i class="bi bi-play-fill"></i> Play the game <i class="bi bi-arrow-up-right"></i>
-              </a>
-              <a href="https://github.com/alissachimi/gameJam" target="_blank" class="card-link">
-                <i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-up-right"></i>
-              </a>
-            </div>
-          </div>
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="320">
+        <div class="project-card__header">
+          <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🔬</span></div>
+          <span class="project-card__type">Research</span>
+        </div>
+        <h3>Vulnerability Detection via ML</h3>
+        <p>Undergraduate research at Mizzou developing machine learning methods to detect code vulnerabilities. Built an MLP ensemble in PyTorch and evaluated it against the PrimeVul and DiverseVul datasets. Presented at Show Me Research Week and Fall Research Day. Awarded the Honors College Outstanding Undergraduate Research Award.</p>
+        <div class="project-card__tags">
+          <span>PyTorch</span><span>Machine Learning</span><span>MLP</span><span>Cybersecurity</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:0.4rem; margin-top:auto;">
+          <a href="https://linkedin.com/in/alissachimienti" target="_blank" class="card-link">
+            <i class="bi bi-linkedin"></i> View on LinkedIn <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
 
-          <div class="project-card glass-card project-card--add" data-aos="fade-up" data-aos-delay="160">
-            <i class="bi bi-plus-circle"></i>
-            <p>More coming soon</p>
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="project-card__header">
+            <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🍳</span></div>
+            <span class="project-card__type">iOS App</span>
           </div>
+          <h3>sizzlr</h3>
+          <p>A dating-style app for finding your next favorite meal — swipe right on recipes you love, left on ones you don't, and let sizzlr build your personalized cookbook over time.</p>
+          <div class="project-card__tags">
+            <span>iOS</span><span>Swift</span><span>UX Design</span>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:0.4rem; margin-top:auto;">
+            <a href="https://www.figma.com/design/Si3trazCJm9ZRiNJc4lisE/UX-Final-Project?node-id=0-1&p=f&t=nODOWrreNnuZgX4q-0" target="_blank" class="card-link">
+              <i class="bi bi-vector-pen"></i> View Figma prototype <i class="bi bi-arrow-up-right"></i>
+            </a>
+            <a href="https://github.com/alissachimi/sizzlr" target="_blank" class="card-link">
+              <i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-up-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="project-card__header">
+            <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🌱</span></div>
+            <span class="project-card__type">Web Game</span>
+          </div>
+          <h3>Bloomville Garden Adventures</h3>
+          <p>Co-created a garden-themed game built with Kaboom.js for the 2024 48 hr Adroit game jam. Placed 2nd in the college category.</p>
+          <div class="project-card__tags">
+            <span>Kaboom.js</span><span>JavaScript</span>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:0.4rem; margin-top:auto;">
+            <a href="/garden_game" class="card-link">
+              <i class="bi bi-play-fill"></i> Play the game <i class="bi bi-arrow-up-right"></i>
+            </a>
+            <a href="https://github.com/alissachimi/gameJam" target="_blank" class="card-link">
+              <i class="bi bi-github"></i> View on GitHub <i class="bi bi-arrow-up-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card glass-card project-card--add" data-aos="fade-up" data-aos-delay="160">
+          <i class="bi bi-plus-circle"></i>
+          <p>More coming soon</p>
+        </div>
 
         </div>
       </div>
@@ -247,6 +284,76 @@
     <footer class="footer">
       <p>Alissa Chimienti · <span id="year"></span></p>
     </footer>
+
+    <!-- Hangry Bears Instructions Modal -->
+  <!-- Hangry Bears Instructions Modal -->
+<div id="hangryBearsModal" style="display:none; position:fixed; inset:0; z-index:9999; align-items:center; justify-content:center; background:rgba(13,6,24,0.85); backdrop-filter:blur(8px); overflow-y:auto; padding:1.5rem 1rem;">
+  <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(201,184,255,0.2); border-radius:20px; padding:2rem; max-width:440px; width:100%; text-align:center; font-family:'DM Sans',sans-serif; color:#F5F0FF; box-shadow:0 8px 48px rgba(124,58,237,0.3); margin:auto;">
+    <div style="font-size:2rem; margin-bottom:0.4rem;">🐻</div>
+    <h2 style="font-family:'Playfair Display',serif; font-size:1.5rem; margin:0 0 0.2rem; background:linear-gradient(135deg,#C9B8FF,#F0A0C8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">Hangry Bears</h2>
+    <p style="color:rgba(201,184,255,0.6); font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase; margin:0 0 1.25rem;">2-player local & LAN fighter</p>
+
+    <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(201,184,255,0.1); border-radius:12px; padding:1rem; text-align:left; margin-bottom:0.85rem; display:flex; flex-direction:column; gap:0.6rem;">
+
+      <div style="display:flex; align-items:flex-start; gap:0.65rem; font-size:0.85rem;">
+        <span style="font-size:1rem; flex-shrink:0;">😡</span>
+        <span style="color:rgba(201,184,255,0.8);">Bears get <strong style="color:#F0A0C8;">hangry</strong> when their health gets low — unlocking stronger, upgraded weapons. Don't let them get desperate!</span>
+      </div>
+
+      <div style="height:1px; background:rgba(201,184,255,0.08);"></div>
+
+      <p style="font-size:0.72rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:rgba(201,184,255,0.5); margin:0;">Local Mode — same keyboard</p>
+
+      <div style="display:flex; align-items:center; gap:0.65rem; font-size:0.85rem;">
+        <span style="font-size:1rem; flex-shrink:0;">🐻</span>
+        <span style="color:rgba(201,184,255,0.8);">P1: <strong style="color:#C9B8FF;">A/D</strong> move, <strong style="color:#C9B8FF;">W</strong> jump, <strong style="color:#C9B8FF;">F</strong> attack</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:0.65rem; font-size:0.85rem;">
+        <span style="font-size:1rem; flex-shrink:0;">🍩</span>
+        <span style="color:rgba(201,184,255,0.8);">P2: <strong style="color:#C9B8FF;">← →</strong> move, <strong style="color:#C9B8FF;">↑</strong> jump, <strong style="color:#C9B8FF;">Space</strong> attack</span>
+      </div>
+
+      <div style="height:1px; background:rgba(201,184,255,0.08);"></div>
+
+      <p style="font-size:0.72rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:rgba(201,184,255,0.5); margin:0;">LAN Mode — two computers</p>
+
+      <div style="display:flex; align-items:center; gap:0.65rem; font-size:0.85rem;">
+        <span style="font-size:1rem; flex-shrink:0;">🌐</span>
+        <span style="color:rgba(201,184,255,0.8);">Both players use <strong style="color:#C9B8FF;">← →</strong> move, <strong style="color:#C9B8FF;">↑</strong> jump, <strong style="color:#C9B8FF;">Space</strong> attack</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:0.65rem; font-size:0.85rem;">
+        <span style="font-size:1rem; flex-shrink:0;">📡</span>
+        <span style="color:rgba(201,184,255,0.8);">Host generates a code — other player enters it to connect over LAN</span>
+      </div>
+
+      <div style="height:1px; background:rgba(201,184,255,0.08);"></div>
+
+      <div style="display:flex; align-items:center; gap:0.65rem; font-size:0.85rem;">
+        <span style="font-size:1rem; flex-shrink:0;">🍩</span>
+        <span style="color:rgba(201,184,255,0.8);">Collect <strong style="color:#C9B8FF;">powerups</strong> on the conveyor belt and knock your opponent's health to zero to win</span>
+      </div>
+
+    </div>
+
+    <div style="background:rgba(124,58,237,0.1); border:1px solid rgba(124,58,237,0.25); border-radius:10px; padding:0.75rem 1rem; margin-bottom:1.25rem; font-size:0.78rem; color:rgba(201,184,255,0.7); display:flex; align-items:center; gap:0.5rem;">
+      <span>🚫📱</span>
+      <span>Windows desktop only — requires a <strong style="color:#C9B8FF;">keyboard</strong> to play.</span>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:0.6rem;">
+      <a href="https://github.com/alissachimi/hangry-bears/releases/download/v1.0.0/hangry_bears.exe" target="_blank" style="display:flex; align-items:center; justify-content:center; gap:0.5rem; background:linear-gradient(135deg,#7C3AED,#9B30FF); color:#fff; border:none; border-radius:999px; padding:0.7rem 1.5rem; font-family:'DM Sans',sans-serif; font-size:0.9rem; font-weight:600; cursor:pointer; box-shadow:0 4px 20px rgba(124,58,237,0.4); text-decoration:none;">
+        <i class="bi bi-download"></i> Download for Windows
+      </a>
+      <a href="https://github.com/alissachimi/hangry-bears/tree/multiplayer_fixed" target="_blank" style="display:flex; align-items:center; justify-content:center; gap:0.5rem; background:transparent; color:#C9B8FF; border:1.5px solid rgba(201,184,255,0.2); border-radius:999px; padding:0.65rem 1.5rem; font-family:'DM Sans',sans-serif; font-size:0.85rem; font-weight:500; cursor:pointer; text-decoration:none;">
+        <i class="bi bi-github"></i> View on GitHub
+      </a>
+      <button onclick="document.getElementById('hangryBearsModal').style.display='none'" style="background:transparent; color:rgba(201,184,255,0.45); border:none; font-family:'DM Sans',sans-serif; font-size:0.78rem; cursor:pointer; padding:0.25rem;">
+        close
+      </button>
+    </div>
+
+  </div>
+</div>
 
   </div><!-- /page-wrap -->
 

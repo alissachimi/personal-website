@@ -1,5 +1,6 @@
 import re
 import time
+import os
 import threading
 import requests
 from flask import Flask, render_template, jsonify, send_from_directory
@@ -86,4 +87,5 @@ def gangster_goose_static(filename):
     return send_from_directory("static/gangster_goose", filename)
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port)
