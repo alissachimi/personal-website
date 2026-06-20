@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Gangster Goose</title>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3/dist/phaser.js"></script>
+    <link rel="icon" type="image/png" href="static/gangster_goose/assets/gangster_goose.png">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: rgb(28, 28, 28);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        canvas {
+            border-radius: 16px;
+            box-shadow: 0 0 40px #f216a3;
+        }
+
+    </style>
+</head>
+<body>
+    <button onclick="window.location.href='/'" style="position:fixed; top:1.25rem; left:1.25rem; z-index:999; display:flex; align-items:center; gap:0.5rem; background:rgba(255,255,255,0.05); border:1px solid rgba(201,184,255,0.2); border-radius:999px; padding:0.5rem 1.1rem 0.5rem 0.85rem; font-family:'DM Sans',sans-serif; font-size:0.875rem; font-weight:500; color:#C9B8FF; cursor:pointer; backdrop-filter:blur(12px); transition:all 0.25s;" onmouseover="this.style.background='rgba(124,58,237,0.18)'; this.style.borderColor='rgba(201,184,255,0.4)'" onmouseout="this.style.background='rgba(255,255,255,0.05)'; this.style.borderColor='rgba(201,184,255,0.2)'">
+		<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M10 3L5 8L10 13" stroke="#C9B8FF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+		</svg>
+		back
+	</button>
+
+    <!-- Gangster Goose Instructions Modal -->
+    <div id="gooseInstructionsModal" style="display:flex; position:fixed; inset:0; z-index:9999; align-items:center; justify-content:center; background:rgba(13,6,24,0.85); backdrop-filter:blur(8px);">
+        <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(201,184,255,0.2); border-radius:20px; padding:2.5rem; max-width:460px; width:90%; text-align:center; font-family:'DM Sans',sans-serif; color:#F5F0FF; box-shadow:0 8px 48px rgba(124,58,237,0.3);">
+        <div style="font-size:2.5rem; margin-bottom:0.5rem;">🪿</div>
+        <h2 style="font-family:'Playfair Display',serif; font-size:1.75rem; margin:0 0 0.25rem; background:linear-gradient(135deg,#C9B8FF,#F0A0C8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">Gangster Goose</h2>
+        <p style="color:rgba(201,184,255,0.6); font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase; margin:0 0 1.5rem;">will you choose good or evil?</p>
+    
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(201,184,255,0.1); border-radius:12px; padding:1.25rem; text-align:left; margin-bottom:1rem; display:flex; flex-direction:column; gap:0.75rem;">
+    
+            <div style="display:flex; align-items:flex-start; gap:0.75rem; font-size:0.875rem;">
+            <span style="font-size:1.1rem; flex-shrink:0;">😇</span>
+            <span style="color:rgba(201,184,255,0.8);"><strong style="color:#C9B8FF;">Go Good</strong> — be kind to villagers to earn accessories and build relationships. Outfits weigh you down though, lowering your skill.</span>
+            </div>
+    
+            <div style="display:flex; align-items:flex-start; gap:0.75rem; font-size:0.875rem;">
+            <span style="font-size:1.1rem; flex-shrink:0;">😈</span>
+            <span style="color:rgba(201,184,255,0.8);"><strong style="color:#C9B8FF;">Go Evil</strong> — play Quantum Blackjack to gain skill points. At any point during your hand, perform a <strong style="color:#F0A0C8;">quantum leap</strong> to become the dealer.</span>
+            </div>
+    
+            <div style="display:flex; align-items:flex-start; gap:0.75rem; font-size:0.875rem;">
+            <span style="font-size:1.1rem; flex-shrink:0;">⚔️</span>
+            <span style="color:rgba(201,184,255,0.8);">Be evil towards villagers to <strong style="color:#C9B8FF;">fight them</strong> for skill points — but it's risky if they fight back.</span>
+            </div>
+    
+            <div style="display:flex; align-items:flex-start; gap:0.75rem; font-size:0.875rem;">
+            <span style="font-size:1.1rem; flex-shrink:0;">🏆</span>
+            <span style="color:rgba(201,184,255,0.8);"><strong style="color:#C9B8FF;">Goal:</strong> earn all accessories (good path) or max your skill (evil path) to unlock <strong style="color:#F0A0C8;">Gangster Status</strong>.</span>
+            </div>
+    
+        </div>
+    
+        <div style="background:rgba(124,58,237,0.1); border:1px solid rgba(124,58,237,0.25); border-radius:10px; padding:0.85rem 1rem; margin-bottom:1.75rem; font-size:0.8rem; color:rgba(201,184,255,0.7); display:flex; align-items:center; gap:0.6rem;">
+            <span style="font-size:1.1rem;">🚫📱</span>
+            <span>This game requires a <strong style="color:#C9B8FF;">keyboard & mouse</strong> — it cannot be played on mobile or tablet.</span>
+        </div>
+    
+        <button onclick="document.getElementById('gooseInstructionsModal').style.display='none'" style="background:linear-gradient(135deg,#7C3AED,#9B30FF); color:#fff; border:none; border-radius:999px; padding:0.75rem 2rem; font-family:'DM Sans',sans-serif; font-size:0.95rem; font-weight:600; cursor:pointer; box-shadow:0 4px 20px rgba(124,58,237,0.4);" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'">
+            Let's Play! 🪿
+        </button>
+        </div>
+    </div>
+
+    <script type="module" src="static/gangster_goose/main.js"></script>
+</body>
+</html>
