@@ -7,9 +7,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media=\'all\'" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
 </head>
 <body>
@@ -25,7 +24,7 @@
     <!-- ─── PROFILE HEADER ────────────────────────────── -->
     <header class="profile">
       <div class="profile__avatar-ring">
-        <img src="/static/images/alissa_profile.png" alt="Alissa Chimienti" class="profile__avatar" />
+        <img src="/static/images/alissa_profile.webp" width="134" height="134" alt="Alissa Chimienti" class="profile__avatar" />
       </div>
       <h1 class="profile__name">Alissa<br /><em>Chimienti</em></h1>
       <p class="profile__tagline">developer · designer · creator</p>
@@ -46,7 +45,7 @@
         <p class="panel-sub">my favorite creations</p>
         <div class="cards-grid">
 
-          <div class="project-card glass-card project-card--tabby" data-aos="fade-up">
+          <div class="project-card glass-card project-card--tabby">
             <div class="project-card__header">
               <div class="project-card__icon project-card__icon--cat"><span>🐱</span></div>
               <span class="project-card__type">Website</span>
@@ -59,7 +58,7 @@
             <a href="https://www.mytabbycats.com" target="_blank" class="card-link">Visit site <i class="bi bi-arrow-up-right"></i></a>
           </div>
 
-          <div class="project-card glass-card project-card--tabby project-card--extension" data-aos="fade-up" data-aos-delay="80">
+          <div class="project-card glass-card project-card--tabby project-card--extension">
             <div class="project-card__header">
               <div class="project-card__icon project-card__icon--cat"><span>🧩</span></div>
               <span class="project-card__type">Chrome Extension</span>
@@ -81,12 +80,12 @@
                 <span id="ext-rating" class="ext-stat__value">—</span>
                 <span class="ext-stat__label">rating</span>
               </div>
-              <div class="ext-stat-pulse" id="ext-pulse" title="Live data"></div>
+              <div class="ext-stat-pulse" id="ext-pulse" title="Live data" hidden></div>
             </div>
             <a href="https://chromewebstore.google.com/detail/tabby-cats-extension/jbcjahgocncdmgacdjhkkpajlemmpigb" target="_blank" class="card-link">View on Chrome Web Store <i class="bi bi-arrow-up-right"></i></a>
           </div>
 
-          <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card glass-card">
             <div class="project-card__header">
               <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🪿</span></div>
               <span class="project-card__type">Web Game</span>
@@ -106,7 +105,7 @@
             </div>
           </div>
 
-      <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="280">
+      <div class="project-card glass-card">
       <div class="project-card__header">
         <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🐻</span></div>
         <span class="project-card__type">Desktop Game</span>
@@ -126,7 +125,7 @@
       </div>
     </div>
 
-        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="320">
+        <div class="project-card glass-card">
         <div class="project-card__header">
           <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🔬</span></div>
           <span class="project-card__type">Research</span>
@@ -143,7 +142,7 @@
         </div>
       </div>
 
-        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="project-card glass-card">
           <div class="project-card__header">
             <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🍳</span></div>
             <span class="project-card__type">iOS App</span>
@@ -163,7 +162,7 @@
           </div>
         </div>
 
-        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="240">
+        <div class="project-card glass-card">
           <div class="project-card__header">
             <div class="project-card__icon project-card__icon--cat"><span style="font-size:1.3rem">🌱</span></div>
             <span class="project-card__type">Web Game</span>
@@ -183,7 +182,7 @@
           </div>
         </div>
 
-        <div class="project-card glass-card project-card--add" data-aos="fade-up" data-aos-delay="160">
+        <div class="project-card glass-card project-card--add">
           <i class="bi bi-plus-circle"></i>
           <p>More coming soon</p>
         </div>
@@ -197,7 +196,7 @@
         <div class="school-layout">
           <div class="timeline">
 
-            <div class="timeline-item" data-aos="fade-right">
+            <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="glass-card timeline-card">
                 <span class="timeline-year">Aug 2022 – May 2026</span>
@@ -215,7 +214,7 @@
               </div>
             </div>
 
-            <div class="timeline-item" data-aos="fade-right" data-aos-delay="120">
+            <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="glass-card timeline-card">
                 <span class="timeline-year">Aug 2018 – May 2022</span>
@@ -236,7 +235,7 @@
           </div>
 
           <div class="school-extras">
-            <div class="glass-card extras-card" data-aos="fade-left">
+            <div class="glass-card extras-card">
               <h4><i class="bi bi-mortarboard-fill"></i> Awards</h4>
               <ul>
                 <li>Outstanding Junior — Mizzou EECS Department</li>
@@ -255,21 +254,21 @@
         <p class="panel-sub">links to my socials!</p>
         <div class="social-grid">
 
-          <a href="https://github.com/alissachimi" target="_blank" class="social-card glass-card" data-aos="fade-up">
+          <a href="https://github.com/alissachimi" target="_blank" class="social-card glass-card">
             <div class="social-card__icon social-card__icon--github"><i class="bi bi-github"></i></div>
             <h3>GitHub</h3>
             <p>see all my repos &amp; code experiments</p>
             <span class="card-link">@alissachimi <i class="bi bi-arrow-up-right"></i></span>
           </a>
 
-          <a href="https://linkedin.com/in/alissachimienti" target="_blank" class="social-card glass-card" data-aos="fade-up" data-aos-delay="80">
+          <a href="https://linkedin.com/in/alissachimienti" target="_blank" class="social-card glass-card">
             <div class="social-card__icon social-card__icon--linkedin"><i class="bi bi-linkedin"></i></div>
             <h3>LinkedIn</h3>
             <p>my professional profile, experience, and career highlights</p>
             <span class="card-link">Alissa Chimienti <i class="bi bi-arrow-up-right"></i></span>
           </a>
 
-          <a href="https://instagram.com/alissabakess" target="_blank" class="social-card glass-card" data-aos="fade-up" data-aos-delay="160">
+          <a href="https://instagram.com/alissabakess" target="_blank" class="social-card glass-card">
             <div class="social-card__icon social-card__icon--instagram"><i class="bi bi-instagram"></i></div>
             <h3>Instagram</h3>
             <p>highlights of my other passion -- baking!</p>
@@ -357,7 +356,6 @@
 
   </div><!-- /page-wrap -->
 
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script src="{{ url_for('static', filename='js/main.js') }}"></script>
 </body>
 </html>

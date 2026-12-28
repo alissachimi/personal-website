@@ -1,6 +1,3 @@
-// ─── AOS ─────────────────────────────────────────────────
-AOS.init({ duration: 600, once: false, offset: 40 });
-
 // ─── YEAR ─────────────────────────────────────────────────
 document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -13,7 +10,6 @@ function showTab(id) {
   panels.forEach(p => {
     const active = p.id === 'tab-' + id;
     p.classList.toggle('panel--active', active);
-    if (active) setTimeout(() => AOS.refresh(), 50);
   });
 }
 
@@ -32,15 +28,17 @@ async function fetchExtensionStats() {
     const usersEl  = document.getElementById('ext-users');
     const ratingEl = document.getElementById('ext-rating');
     const pulseEl  = document.getElementById('ext-pulse');
-    if (usersEl && data.users != null) {
+    if (usersEl && data.users == null) {
+      usersEl.textContent = '—';
+    } else if (usersEl) {
       const target  = parseInt(data.users, 10);
       const current = parseInt(usersEl.textContent.replace(/\D/g, '')) || 0;
       if (target !== current) animateCount(usersEl, current, target, 800);
     }
-    if (ratingEl && data.rating != null) {
-      ratingEl.textContent = parseFloat(data.rating).toFixed(1);
+    if (ratingEl) {
+      ratingEl.textContent = data.rating == null ? '—' : parseFloat(data.rating).toFixed(1);
     }
-    if (pulseEl) pulseEl.title = 'Live · updated just now';
+    if (pulseEl) pulseEl.hidden = !data.live;
   } catch (err) {
     console.warn('Could not fetch extension stats:', err);
   }
@@ -58,4 +56,5 @@ function animateCount(el, from, to, duration) {
 }
 
 fetchExtensionStats();
+setTimeout(fetchExtensionStats, 5_000); // the server may still have been fetching
 setInterval(fetchExtensionStats, 60_000);
